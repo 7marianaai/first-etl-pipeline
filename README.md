@@ -50,7 +50,7 @@ Faker → приведение типов и нормализация стату
 Нужны Python 3.10+ и запущенный Docker с Compose
 
 ```bash
-git clone https://github.com/7marianaai/dz1.git
+git clone https://github.com/7marianaai/first-etl-pipeline.git dz1
 cd dz1
 cp .env.example .env
 docker compose up -d --wait
